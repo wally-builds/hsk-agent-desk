@@ -6,3 +6,15 @@ compatibility_flags = ["nodejs_compat"]
 [vars]
 PAY_TO = "0xcC4c47c0DaD2D45776184E10A2D24075b81aB23F"
 FACILITATOR_URL = "https://facilitator.ultravioletadao.xyz"
+
+[[kv_namespaces]]
+binding = "MEDIA"
+id = "4333e94545f04c78ac13dc53a62545b8"
+
+[[durable_objects.bindings]]
+name = "HSP_ORDERS"
+class_name = "HspOrder"
+
+[[migrations]]
+tag = "hsp-v1"
+new_sqlite_classes = ["HspOrder"]
