@@ -1,0 +1,1 @@
+{ "name": "hsk-agent-desk", "version": "1.0.0", "type": "module", "license": "MIT", "description": "x402 pay-per-call HashKey Chain data for AI agents (USDC on HashKey Chain or Base)", "dependencies": { "viem": "^2" }, "devDependencies": { "wrangler": "^4" } }
